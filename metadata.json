@@ -1,0 +1,6 @@
+{
+  "name": "Notification Saver",
+  "description": "amerhossein rahro Keep track of all your incoming notifications in one place. Includes robust search, app filtering, statistics, and automatic old notification deletion intervals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
